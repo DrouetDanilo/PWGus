@@ -7,14 +7,14 @@ import { getAuth } from 'firebase/auth';
 import { getDatabase } from 'firebase/database';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDJJPlfUulfVS0OQz_PAmNJ6jQsnsPu_Uw",
-  authDomain: "nardis-vintages.firebaseapp.com",
-  databaseURL: "https://nardis-vintages-default-rtdb.firebaseio.com/",
-  projectId: "nardis-vintages",
-  storageBucket: "nardis-vintages.appspot.com",
-  messagingSenderId: "673795883233",
-  appId: "1:673795883233:web:323c9ddd9f732c44a7f7a0",
-  measurementId: "G-0TLF27HY33"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  databaseURL: import.meta.env.VITE_FIREBASE_DATABASE_URL,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
 };
 
 const app = initializeApp(firebaseConfig);
